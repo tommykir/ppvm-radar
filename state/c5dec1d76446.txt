@@ -98,7 +98,6 @@ Migrate from Evals
 Fine-tuning Optimization cycle
 Supervised fine-tuning
 Vision fine-tuning
-Direct preference optimization
 Best practices
 Graders
 Assistants API Migration guide
@@ -775,7 +774,6 @@ Migrate from Evals
 Fine-tuning Optimization cycle
 Supervised fine-tuning
 Vision fine-tuning
-Direct preference optimization
 Best practices
 Graders
 Assistants API Migration guide

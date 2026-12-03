@@ -18,6 +18,8 @@ Audio & voice
 Build speech and realtime voice experiences
 Production
 Deploy and scale your API integrations
+Training
+Build practical skills with guided API training
 API reference
 Explore endpoints, parameters, and responses
 ChatGPT Plugins
@@ -50,7 +52,7 @@ Learn
 Docs, videos, and demo apps for building with OpenAI
 Community
 Programs, meetups, and support for builders
-Overview Models Agents Tools Audio & voice Production API reference
+Overview Models Agents Tools Audio & voice Production Training API reference
 Search the API docs
 Search docs
 Suggested
@@ -59,7 +61,7 @@ Primary navigation API ChatGPT Docs Use cases Training Resources Resources
 Search docs
 Suggested
 responses create reasoning_effort realtime prompt caching
-Overview Models Agents Tools Audio & voice Production API reference
+Overview Models Agents Tools Audio & voice Production Training API reference
 Docs Overview
 Home
 Get started
@@ -295,6 +297,10 @@ Rate limits
 Spend limits
 Admin APIs
 Error codes
+Home
+Training
+Agents API
+GPT-Live
 Overview Plugins Sign in with ChatGPT Commerce Agent Access Ads Workspace Agents ChatGPT + Codex user docs Use cases
 Docs Overview
 Home

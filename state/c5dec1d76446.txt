@@ -348,6 +348,7 @@ Quickstart
 Request a client ID
 Identity
 On your website
+In your iOS or Android app
 In your ChatGPT plugin
 Account security notification
 ChatGPT plan usage

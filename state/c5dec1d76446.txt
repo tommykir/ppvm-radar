@@ -387,21 +387,16 @@ Campaign Management
 Bidding & Budgets
 Targeting
 Product Feeds
+Upload creative assets
 Hotel Feeds (limited beta)
 Conversion Tracking
 Reporting
+Insights queries
 Troubleshooting
 Account Management
 API Reference
+Introduction
 Authentication
-Ad Account
-Audit Logs
-Campaigns
-Ad Groups
-Ads
-Insights
-Files
-Conversion Setup
 Home
 Get started
 Trigger workspace agent runs

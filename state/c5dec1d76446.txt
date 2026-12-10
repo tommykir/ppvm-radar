@@ -304,6 +304,8 @@ Home
 Training
 Agents API
 GPT-Live
+Decisions API
+Security and Guardrails
 Overview Plugins Sign in with ChatGPT Commerce Agent Access Ads Workspace Agents ChatGPT + Codex user docs Use cases
 Docs Overview
 Home

@@ -68,7 +68,7 @@ Docs Overview
 Home
 Get started
 Quickstart
-Using GPT-6.2
+Using GPT-6.3
 Key concepts
 API credits for ChatGPT subscribers
 Core concepts
@@ -79,9 +79,12 @@ Background mode
 Streaming
 WebSocket mode
 Mid-turn steering
+Persistent reasoning
 Multi-agent
 Webhooks
 File inputs
+Audio understanding
+Video understanding
 Compaction
 Counting tokens
 SDKs and CLI
@@ -206,6 +209,7 @@ Apply Patch
 Code interpreter
 Media
 Image generation
+Video understanding
 Overview
 GPT-Live
 Getting started
@@ -232,6 +236,7 @@ WebSockets
 Telephony and SIP
 Server-side controls
 Audio processing
+Audio understanding
 File transcription
 Live transcription
 Live translation
@@ -750,7 +755,7 @@ Ask AI
 Home
 Get started
 Quickstart
-Using GPT-6.2
+Using GPT-6.3
 Key concepts
 API credits for ChatGPT subscribers
 Core concepts
@@ -761,9 +766,12 @@ Background mode
 Streaming
 WebSocket mode
 Mid-turn steering
+Persistent reasoning
 Multi-agent
 Webhooks
 File inputs
+Audio understanding
+Video understanding
 Compaction
 Counting tokens
 SDKs and CLI

@@ -59,7 +59,7 @@ Search the API docs
 Search docs
 Suggested
 responses create reasoning_effort realtime prompt caching
-Primary navigation API ChatGPT Docs Use cases Training Resources Resources
+Primary navigation Home API ChatGPT Docs Use cases Training Resources Resources
 Search docs
 Suggested
 responses create reasoning_effort realtime prompt caching
@@ -677,6 +677,19 @@ Finance
 Sales
 Life Sciences
 Education
+Home
+Courses
+Walkthroughs
+Training by role
+Business users
+Builders
+Admins
+Training by product
+ChatGPT
+Codex
+Dots
+Sites
+API Platform
 Home
 Videos
 Showcase

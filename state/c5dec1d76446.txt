@@ -142,6 +142,7 @@ Architecture
 Configuring Agents
 Sessions Run and continue sessions
 Events and items
+Outcomes
 Memory and history
 Manage sessions
 Scheduled automations

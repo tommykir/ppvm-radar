@@ -561,6 +561,7 @@ Security Review
 Improving the threat model
 Notifications
 FAQ
+Daybreak Red Team Quickstart
 Codex Security plugin Quickstart
 Run a security scan
 Run a deep scan

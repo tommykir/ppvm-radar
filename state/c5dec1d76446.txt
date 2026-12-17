@@ -324,6 +324,7 @@ Add UI to your MCP server (optional)
 Add events to your MCP server (optional)
 Extensions
 Authenticate users
+Managed authorization
 Build skills
 Package your plugin
 Examples

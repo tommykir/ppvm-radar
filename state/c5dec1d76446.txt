@@ -140,6 +140,9 @@ Overview
 Quickstart
 Architecture
 Configuring Agents
+Prebuilt agents Code review agent
+CI diagnosis agent
+Security review agent
 Sessions Run and continue sessions
 Events and items
 Outcomes

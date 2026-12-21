@@ -255,7 +255,12 @@ Predicted Outputs
 Accuracy optimization
 Evaluation
 Evaluation best practices
-Promptfoo
+Promptfoo Get started
+OpenAI-hosted setup
+Targets
+Evals
+Red team scans
+Findings and reports
 Cost and throughput
 Cost optimization
 Prompt caching Prompt cache diagnostics
